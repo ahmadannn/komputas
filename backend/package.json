@@ -1,0 +1,17 @@
+{
+  "name": "stock-ai-backend",
+  "version": "1.0.0",
+  "description": "Back-end HTTP REST API for Stock AI Management (Tugas 11 - CAK3EAB3)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "stock-management",
+    "rest-api",
+    "http",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
